@@ -11,9 +11,7 @@
           @update:model-value="onStatusChange"
         >
           <SelectTrigger class="w-[160px]">
-            <SelectValue
-              :placeholder="$t('outbox.filters.allStatuses')"
-            />
+            <SelectValue :placeholder="$t('outbox.filters.allStatuses')" />
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="all">
@@ -58,25 +56,17 @@
         <TableHeader>
           <TableRow>
             <TableHead>{{ $t("outbox.fields.status") }}</TableHead>
-            <TableHead>{{
-              $t("outbox.fields.eventType")
-            }}</TableHead>
-            <TableHead>{{
-              $t("outbox.fields.targetUrl")
-            }}</TableHead>
+            <TableHead>{{ $t("outbox.fields.eventType") }}</TableHead>
+            <TableHead>{{ $t("outbox.fields.targetUrl") }}</TableHead>
             <TableHead class="text-right">
               {{ $t("outbox.fields.attempts") }}
             </TableHead>
-            <TableHead>{{
-              $t("outbox.fields.lastError")
-            }}</TableHead>
+            <TableHead>{{ $t("outbox.fields.lastError") }}</TableHead>
             <TableHead v-if="showTenantCol">
               {{ $t("outbox.fields.tenant") }}
             </TableHead>
             <TableHead>{{ $t("outbox.fields.created") }}</TableHead>
-            <TableHead>{{
-              $t("outbox.fields.nextRetry")
-            }}</TableHead>
+            <TableHead>{{ $t("outbox.fields.nextRetry") }}</TableHead>
             <TableHead />
           </TableRow>
         </TableHeader>
