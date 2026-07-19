@@ -3,6 +3,10 @@ import { outboxRoutes } from "./routes";
 import { getOutboxLinks } from "./links";
 import enUS from "./i18n/en-US";
 import fr from "./i18n/fr";
+import es from "./i18n/es";
+import it from "./i18n/it";
+import de from "./i18n/de";
+import pt from "./i18n/pt";
 
 export interface OutboxModuleOptions {
   requiredFeature?: string;
@@ -22,6 +26,6 @@ export function createOutboxModule(opts: OutboxModuleOptions = {}): HubModule {
     landingPriority: opts.landingPriority,
     routes: (layouts) => outboxRoutes(layouts.MainLayout),
     navLinks: (ctx) => getOutboxLinks(ctx.t, opts.navIcon ?? "outbox"),
-    messages: { "en-US": enUS, fr },
+    messages: { "en-US": enUS, fr, es, it, de, pt },
   };
 }
