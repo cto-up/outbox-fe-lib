@@ -33,7 +33,8 @@ export default {
     delete: {
       label: "Elimina",
       title: "Elimina messaggio outbox",
-      confirm: 'Eliminare "%{name}"? Questa operazione non può essere annullata.',
+      confirm:
+        'Eliminare "%{name}"? Questa operazione non può essere annullata.',
       success: "Messaggio eliminato",
     },
   },
