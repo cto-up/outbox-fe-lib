@@ -100,7 +100,7 @@
               <TableCell class="max-w-[200px]">
                 <span
                   v-if="row.last_error"
-                  class="text-destructive text-xs truncate block"
+                  class="text-error text-xs truncate block"
                   :title="row.last_error"
                 >
                   {{ row.last_error }}
