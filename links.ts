@@ -1,6 +1,9 @@
 import { type MenuLink } from "core-fe-lib/components-shadcn/types/menu-link";
 
-export function getOutboxLinks(t: any, icon: string = "outbox"): MenuLink[] {
+export function getOutboxLinks(
+  t: (key: string) => string,
+  icon: string = "outbox"
+): MenuLink[] {
   return [
     {
       title: t("layout.navigation.outbox.title"),
