@@ -7,7 +7,7 @@ export default {
   filters: {
     allStatuses: "All statuses",
     eventType: "Event type…",
-    tenant: "Tenant ID…",
+    tenant: "Organization ID…",
   },
   status: {
     pending: "Pending",
@@ -21,7 +21,7 @@ export default {
     targetUrl: "Target URL",
     attempts: "Attempts",
     lastError: "Last error",
-    tenant: "Tenant",
+    tenant: "Organization",
     created: "Created",
     nextRetry: "Next retry",
   },

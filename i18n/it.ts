@@ -7,7 +7,7 @@ export default {
   filters: {
     allStatuses: "Tutti gli stati",
     eventType: "Tipo di evento…",
-    tenant: "ID tenant…",
+    tenant: "ID organizzazione…",
   },
   status: {
     pending: "In attesa",
@@ -21,7 +21,7 @@ export default {
     targetUrl: "URL di destinazione",
     attempts: "Tentativi",
     lastError: "Ultimo errore",
-    tenant: "Tenant",
+    tenant: "Organizzazione",
     created: "Creato",
     nextRetry: "Prossimo tentativo",
   },
