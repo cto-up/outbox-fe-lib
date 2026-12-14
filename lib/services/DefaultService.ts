@@ -66,7 +66,7 @@ export class DefaultService {
         });
     }
     /**
-     * Reset a message to pending so the dispatcher will retry it immediately. Works on any status including dead. Requires ADMIN or above.
+     * Reset a message to pending so the dispatcher will retry it immediately. Works on any status including dead, up to 20 attempts in all. Requires ADMIN or above.
      * @param id Outbox message ID
      * @returns OutboxMessage Message reset to pending
      * @throws ApiError
@@ -84,6 +84,7 @@ export class DefaultService {
                 401: `Unauthorized`,
                 403: `Forbidden`,
                 404: `Not found`,
+                409: `The message had 20 attempts already, retries included`,
                 500: `Internal server error`,
             },
         });
